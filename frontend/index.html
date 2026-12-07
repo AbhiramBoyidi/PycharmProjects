@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ultimate Drum Studio</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>ULTIMATE DRUM STUDIO</h1>
+        <p>Your virtual percussion playground</p>
+    </header>
+
+    <main>
+
+        <section class="controls">
+            <label for="kitSelect">Select Drum Kit:</label>
+
+            <select id="kitSelect">
+                <option value="acoustic">Acoustic</option>
+                <option value="electronic">Electronic</option>
+                <option value="orchestral">Orchestral</option>
+                <option value="indian">Indian Percussion</option>
+                <option value="world">World Percussion</option>
+                <option value="hand-percussion">Hand Percussion</option>
+            </select>
+
+            <label for="volume">Master Volume</label>
+            <input type="range" id="volume"
+                   min="0" max="1" step="0.01" value="0.8">
+        </section>
+
+        <section>
+            <h2>Drum Instruments</h2>
+            <div id="drumContainer" class="drum-container">
+                Loading instruments...
+            </div>
+        </section>
+
+    </main>
+
+    <script src="/static/js/audio-engine.js"></script>
+    <script src="/static/js/drum-kit.js"></script>
+    <script src="/static/js/app.js"></script>
+
+</body>
+</html>

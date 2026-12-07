@@ -1,0 +1,35 @@
+
+{
+  "acoustic": [
+    {
+      "id": "kick",
+      "name": "Bass Drum",
+      "key": "A",
+      "sound": "acoustic/kick.wav"
+    },
+    {
+      "id": "snare",
+      "name": "Snare Drum",
+      "key": "S",
+      "sound": "acoustic/snare.wav"
+    },
+    {
+      "id": "hihat",
+      "name": "Closed Hi-Hat",
+      "key": "D",
+      "sound": "acoustic/hihat.wav"
+    },
+    {
+      "id": "crash",
+      "name": "Crash Cymbal",
+      "key": "F",
+      "sound": "acoustic/crash.wav"
+    },
+    {
+      "id": "tom",
+      "name": "Floor Tom",
+      "key": "G",
+      "sound": "acoustic/floor-tom.wav"
+    }
+  ]
+}
